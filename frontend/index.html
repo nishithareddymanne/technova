@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>techNova — Premium Electronics Store</title>
+  <meta name="description" content="Shop the latest TVs, Phones, Laptops, Tablets, Headsets, and AirPods at techNova. Unbeatable prices, fast delivery.">
+  <meta name="keywords" content="electronics, TVs, phones, laptops, tablets, headsets, AirPods, online shopping, techNova">
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🚀</text></svg>">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav id="main-nav"></nav>
+
+  <div class="page-wrapper">
+
+    <!-- Hero Section -->
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="hero-content">
+        <div class="hero-badge">🔥 Summer Sale — Up to 40% Off</div>
+        <h1 id="hero-heading">
+          Your Premier<br>
+          <span class="gradient-text">Electronics Store</span>
+        </h1>
+        <p>Discover the latest TVs, Phones, Laptops, Tablets, Headsets & AirPods. Top brands, unbeatable prices, delivered fast.</p>
+
+        <div class="hero-actions">
+          <div style="display:flex;gap:0;flex:1;max-width:440px;background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius-md);overflow:hidden">
+            <input type="search" id="hero-search" placeholder="Search products, brands…"
+              aria-label="Search products"
+              style="flex:1;padding:14px 16px;background:transparent;border:none;color:var(--text-primary);font-size:0.95rem">
+            <button id="search-btn" class="btn btn-primary" style="border-radius:0;padding:14px 20px" aria-label="Search">
+              🔍 Search
+            </button>
+          </div>
+          <a href="#products-section" class="btn btn-outline" style="white-space:nowrap">Browse All →</a>
+        </div>
+
+        <div class="hero-stats">
+          <div class="hero-stat"><div class="number">500+</div><div class="label">Products</div></div>
+          <div class="hero-stat"><div class="number">6</div><div class="label">Categories</div></div>
+          <div class="hero-stat"><div class="number">50K+</div><div class="label">Happy Customers</div></div>
+          <div class="hero-stat"><div class="number">4.9★</div><div class="label">Avg Rating</div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Categories -->
+    <section class="section" aria-labelledby="categories-heading">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-label">Shop by Category</div>
+          <h2 class="section-title" id="categories-heading">Find What You're Looking For</h2>
+          <p class="section-subtitle">Browse our curated selection of premium electronics</p>
+        </div>
+        <div class="categories-grid" id="categories-grid" role="list" aria-label="Product categories">
+          <!-- Loaded by JS -->
+          <div class="skeleton" style="height:130px;border-radius:16px"></div>
+          <div class="skeleton" style="height:130px;border-radius:16px"></div>
+          <div class="skeleton" style="height:130px;border-radius:16px"></div>
+          <div class="skeleton" style="height:130px;border-radius:16px"></div>
+          <div class="skeleton" style="height:130px;border-radius:16px"></div>
+          <div class="skeleton" style="height:130px;border-radius:16px"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="section" id="products-section" aria-labelledby="products-heading">
+      <div class="container">
+        <div class="section-header" style="display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:16px">
+          <div>
+            <div class="section-label">Our Products</div>
+            <h2 class="section-title" id="products-heading">All Products</h2>
+            <p class="section-subtitle" id="product-count">Loading products…</p>
+          </div>
+          <div class="filter-bar">
+            <label class="sr-only" for="sort-select">Sort products</label>
+            <select id="sort-select" class="filter-select" aria-label="Sort products">
+              <option value="">Sort: Featured</option>
+              <option value="price_asc">Price: Low to High</option>
+              <option value="price_desc">Price: High to Low</option>
+              <option value="rating">Highest Rated</option>
+            </select>
+            <button class="btn btn-ghost" onclick="clearFilters()" id="clear-filters-btn">✕ Clear</button>
+          </div>
+        </div>
+
+        <!-- Products Grid -->
+        <div class="products-grid" id="products-grid" role="list" aria-label="Products">
+          <!-- Loaded by JS -->
+        </div>
+
+        <!-- Pagination -->
+        <div class="pagination" id="pagination" role="navigation" aria-label="Product pages"></div>
+      </div>
+    </section>
+
+    <!-- Promo Banner -->
+    <section style="background:linear-gradient(135deg,#1d4ed8,#4f46e5,#7c3aed);padding:60px 24px;text-align:center" aria-label="Promotional banner">
+      <div style="max-width:600px;margin:0 auto">
+        <div style="font-size:2.5rem;margin-bottom:12px">🎁</div>
+        <h2 style="font-size:1.8rem;font-weight:800;margin-bottom:12px">Free Shipping on Orders Over $50</h2>
+        <p style="color:rgba(255,255,255,0.8);margin-bottom:24px">Plus easy 30-day returns on everything. Shop with confidence.</p>
+        <a href="#products-section" class="btn btn-gold btn-lg">Shop Now & Save</a>
+      </div>
+    </section>
+
+  </div>
+
+  <!-- Footer -->
+  <div id="footer-placeholder"></div>
+
+  <script src="/js/api.js"></script>
+  <script src="/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,13 @@
+{
+  "name": "technova",
+  "version": "1.0.0",
+  "description": "techNova — E-Commerce Web Application",
+  "main": "server.js",
+  "scripts": {
+    "start": "agy-node server.js",
+    "dev": "agy-node server.js"
+  },
+  "keywords": ["ecommerce", "nodejs", "sqlite"],
+  "author": "ShopEase",
+  "license": "MIT"
+}

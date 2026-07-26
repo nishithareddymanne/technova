@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shopping Cart — techNova</title>
+  <meta name="description" content="View and manage your shopping cart at techNova.">
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🚀</text></svg>">
+</head>
+<body>
+
+  <nav id="main-nav"></nav>
+
+  <div class="page-wrapper">
+    <main style="max-width:var(--max-width);margin:0 auto;padding:32px 24px 16px">
+      <h1 style="font-size:1.8rem;font-weight:800;letter-spacing:-0.5px;margin-bottom:6px">🛒 Shopping Cart</h1>
+      <p style="color:var(--text-muted);font-size:0.9rem;margin-bottom:8px">Review your items before checkout</p>
+    </main>
+
+    <div class="cart-layout">
+      <!-- Cart Items -->
+      <section aria-label="Cart items">
+        <div id="cart-items">
+          <!-- Loaded by JS -->
+        </div>
+      </section>
+
+      <!-- Order Summary -->
+      <aside aria-label="Order summary">
+        <div class="order-summary" id="order-summary">
+          <!-- Loaded by JS -->
+        </div>
+      </aside>
+    </div>
+  </div>
+
+  <div id="footer-placeholder"></div>
+
+  <script src="/js/api.js"></script>
+  <script src="/js/cart.js"></script>
+</body>
+</html>

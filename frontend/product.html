@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product Detail — techNova</title>
+  <meta name="description" content="View product details, specifications, and add to your cart at techNova.">
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🚀</text></svg>">
+</head>
+<body>
+
+  <nav id="main-nav"></nav>
+
+  <div class="page-wrapper">
+
+    <!-- Breadcrumb -->
+    <nav class="breadcrumb" id="breadcrumb" aria-label="Breadcrumb navigation">
+      <a href="/">Home</a>
+      <span class="sep">›</span>
+      <span class="current">Loading…</span>
+    </nav>
+
+    <!-- Product Main -->
+    <main id="product-main" aria-label="Product details">
+      <!-- Loading state -->
+      <div class="product-detail-layout">
+        <div class="skeleton" style="aspect-ratio:1;border-radius:24px"></div>
+        <div>
+          <div class="skeleton" style="height:14px;width:40%;margin-bottom:12px"></div>
+          <div class="skeleton" style="height:32px;width:85%;margin-bottom:8px"></div>
+          <div class="skeleton" style="height:32px;width:60%;margin-bottom:20px"></div>
+          <div class="skeleton" style="height:14px;width:100%;margin-bottom:8px"></div>
+          <div class="skeleton" style="height:14px;width:90%;margin-bottom:8px"></div>
+          <div class="skeleton" style="height:14px;width:70%;margin-bottom:30px"></div>
+          <div class="skeleton" style="height:48px;border-radius:12px"></div>
+        </div>
+      </div>
+    </main>
+
+    <!-- Related products -->
+    <div id="related-section"></div>
+
+  </div>
+
+  <div id="footer-placeholder"></div>
+
+  <script src="/js/api.js"></script>
+  <script src="/js/product.js"></script>
+</body>
+</html>

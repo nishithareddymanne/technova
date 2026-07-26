@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Orders — techNova</title>
+  <meta name="description" content="View your order history and track deliveries at techNova.">
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🚀</text></svg>">
+</head>
+<body>
+
+  <nav id="main-nav"></nav>
+
+  <div class="page-wrapper">
+    <main class="orders-layout">
+      <div style="margin-bottom:28px">
+        <h1 id="orders-greeting" style="font-size:1.8rem;font-weight:800;letter-spacing:-0.5px;margin-bottom:6px">📋 My Orders</h1>
+        <p style="color:var(--text-muted)">Track and manage your purchases</p>
+      </div>
+
+      <div id="orders-container">
+        <!-- Loaded by JS -->
+      </div>
+    </main>
+  </div>
+
+  <div id="footer-placeholder"></div>
+
+  <script src="/js/api.js"></script>
+  <script src="/js/orders.js"></script>
+</body>
+</html>

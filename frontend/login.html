@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign In — techNova</title>
+  <meta name="description" content="Sign in or create an account at techNova to track orders and save your cart.">
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🚀</text></svg>">
+  <style>
+    .pw-wrap { position: relative; }
+    .pw-wrap input { padding-right: 44px; }
+    .toggle-password {
+      position: absolute; right: 12px; top: 50%; transform: translateY(-50%);
+      background: none; border: none; color: var(--text-muted); cursor: pointer;
+      font-size: 1rem; padding: 4px;
+      transition: color 0.15s;
+    }
+    .toggle-password:hover { color: var(--text-primary); }
+  </style>
+</head>
+<body>
+
+  <div class="auth-page">
+    <div class="auth-card">
+
+      <!-- Logo -->
+      <div class="auth-logo">
+        <div class="logo-text" aria-label="techNova">🚀 tech<span>Nova</span></div>
+        <p style="color:var(--text-muted);font-size:0.85rem;margin-top:6px">Premium Electronics Store</p>
+      </div>
+
+      <!-- Alert -->
+      <div id="auth-alert" role="alert" aria-live="polite"></div>
+
+      <!-- Tabs -->
+      <div class="auth-tabs" role="tablist" aria-label="Authentication options">
+        <button class="auth-tab active" id="tab-login" role="tab" aria-selected="true"
+          aria-controls="form-login" onclick="switchTab('login')">Sign In</button>
+        <button class="auth-tab" id="tab-register" role="tab" aria-selected="false"
+          aria-controls="form-register" onclick="switchTab('register')">Create Account</button>
+      </div>
+
+      <!-- Login Form -->
+      <form id="form-login" class="auth-form" role="tabpanel" aria-labelledby="tab-login" novalidate>
+        <div class="form-group">
+          <label class="form-label" for="login-email">Email Address</label>
+          <input type="email" id="login-email" name="email" class="form-input"
+            placeholder="your@email.com" autocomplete="email" required>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="login-password">Password</label>
+          <div class="pw-wrap">
+            <input type="password" id="login-password" name="password" class="form-input"
+              placeholder="Enter your password" autocomplete="current-password" required>
+            <button type="button" class="toggle-password" aria-label="Toggle password visibility">👁</button>
+          </div>
+        </div>
+        <button type="submit" id="login-submit-btn" class="btn btn-primary btn-full btn-lg" style="margin-top:8px">
+          Sign In →
+        </button>
+        <div class="auth-divider">or</div>
+        <div style="text-align:center;font-size:0.85rem;color:var(--text-muted)">
+          Don't have an account? <button type="button" onclick="switchTab('register')" style="background:none;border:none;color:var(--blue-glow);cursor:pointer;font-size:inherit;font-weight:600">Create one free</button>
+        </div>
+      </form>
+
+      <!-- Register Form -->
+      <form id="form-register" class="auth-form hidden" role="tabpanel" aria-labelledby="tab-register" novalidate>
+        <div class="form-grid">
+          <div class="form-group">
+            <label class="form-label" for="reg-firstname">First Name</label>
+            <input type="text" id="reg-firstname" name="first_name" class="form-input"
+              placeholder="John" autocomplete="given-name">
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="reg-lastname">Last Name</label>
+            <input type="text" id="reg-lastname" name="last_name" class="form-input"
+              placeholder="Doe" autocomplete="family-name">
+          </div>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="reg-email">Email Address *</label>
+          <input type="email" id="reg-email" name="email" class="form-input"
+            placeholder="your@email.com" autocomplete="email" required>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="reg-username">Username *</label>
+          <input type="text" id="reg-username" name="username" class="form-input"
+            placeholder="cooluser123" autocomplete="username" required>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="reg-password">Password * <span style="font-weight:400;color:var(--text-muted)">(min 6 chars)</span></label>
+          <div class="pw-wrap">
+            <input type="password" id="reg-password" name="password" class="form-input"
+              placeholder="Create a strong password" autocomplete="new-password" required minlength="6">
+            <button type="button" class="toggle-password" aria-label="Toggle password">👁</button>
+          </div>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="reg-confirm">Confirm Password *</label>
+          <div class="pw-wrap">
+            <input type="password" id="reg-confirm" name="confirm_password" class="form-input"
+              placeholder="Repeat your password" autocomplete="new-password" required>
+            <button type="button" class="toggle-password" aria-label="Toggle confirm password">👁</button>
+          </div>
+        </div>
+        <button type="submit" id="register-submit-btn" class="btn btn-primary btn-full btn-lg" style="margin-top:8px">
+          Create Account →
+        </button>
+        <div style="text-align:center;font-size:0.8rem;color:var(--text-muted);margin-top:12px">
+          By creating an account you agree to our <a href="#" style="color:var(--blue-glow)">Terms</a> and <a href="#" style="color:var(--blue-glow)">Privacy Policy</a>.
+        </div>
+      </form>
+
+      <!-- Back to shop link -->
+      <div style="text-align:center;margin-top:20px">
+        <a href="/" style="font-size:0.85rem;color:var(--text-muted)">← Back to Shop</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="/js/api.js"></script>
+  <script src="/js/auth.js"></script>
+</body>
+</html>
